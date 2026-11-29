@@ -87,7 +87,10 @@ const BrandAndFounders = () => {
           It is all about the possibilities
         </h1>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16 mt-12 md:mt-16 md:items-end">
+        {/* md:items-start: na abertura o texto acompanha o topo da foto, para aparecer já na 1ª tela
+            (preso à base, ficava abaixo da dobra em quase todo computador). Os capítulos 02 e 03
+            seguem com o texto embaixo. */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16 mt-12 md:mt-16 md:items-start">
           <motion.div className="md:col-span-6 aspect-square overflow-hidden" {...surgir}>
             <img src={abertura.image} alt="" className={`w-full h-full object-cover ${abertura.posicao}`} />
           </motion.div>
