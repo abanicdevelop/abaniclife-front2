@@ -262,6 +262,11 @@ const EncontreSuaRotina = () => {
   // não é uma navegação de fora e não deve reiniciar o estado
   const [chaveEsperada, setChaveEsperada] = useState(null);
 
+  // O teste começou direto no resultado (link com ?necessidade=...) ou nas perguntas?
+  const [comecouNoResultado] = useState(valida);
+  // Depois da primeira ação da pessoa, as trocas de etapa voltam a animar
+  const [interagiu, setInteragiu] = useState(false);
+
   // A página é pré-renderizada sem "?necessidade=..." (1ª pergunta). Até montar no navegador,
   // desenhamos exatamente isso, para o HTML pronto e o React baterem; depois vale o estado real
   // (com ?necessidade=..., o resultado aparece logo em seguida).
@@ -282,6 +287,7 @@ const EncontreSuaRotina = () => {
 
   const responder = (id, valor) => {
     focarDepois.current = true;
+    setInteragiu(true);
     const novas = { ...respostas, [id]: valor };
     setRespostas(novas);
     const proxima = etapa + 1;
@@ -297,6 +303,7 @@ const EncontreSuaRotina = () => {
 
   const refazer = () => {
     focarDepois.current = true;
+    setInteragiu(true);
     setRespostas({});
     setEtapa(0);
     if (parametro) {
@@ -309,6 +316,7 @@ const EncontreSuaRotina = () => {
   // mantendo as respostas; o endereço volta ao do teste e é regravado ao responder de novo
   const voltarDoResultado = () => {
     focarDepois.current = true;
+    setInteragiu(true);
     const pendente = perguntas.findIndex((q) => !respostas[q.id]);
     setEtapa(pendente === -1 ? perguntas.length - 1 : pendente);
     setChaveEsperada("null|null|null");
@@ -331,6 +339,13 @@ const EncontreSuaRotina = () => {
 
   const pergunta = perguntas[etapaTela];
 
+  // Acesso direto ao resultado (?necessidade=...): ele é a primeira tela e não há
+  // animação de saída/entrada para encadear — a entrada (opacity 0 → 1) depende do
+  // AnimatePresence e o resultado podia ficar invisível até rolar a página.
+  // Sem animação inicial ele já nasce visível. Depois da primeira ação da pessoa
+  // (responder, voltar, refazer) as trocas de etapa voltam a animar normalmente.
+  const resultadoDireto = etapaTela === perguntas.length && comecouNoResultado && !interagiu;
+
   return (
     <div style={{ backgroundColor: "var(--abanic-cream)" }}>
       <section className="page-container pt-32 md:pt-40 pb-24 min-h-[80vh]">
@@ -338,7 +353,7 @@ const EncontreSuaRotina = () => {
         <AnimatePresence mode="wait" onExitComplete={voltarAoTopo}>
           <motion.div
             key={etapaTela}
-            initial={{ opacity: 0, y: 16 }}
+            initial={resultadoDireto ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0, transition: { duration: DURACAO } }}
             exit={{ opacity: 0, transition: { duration: DURACAO_SAIDA } }}
           >
@@ -352,6 +367,7 @@ const EncontreSuaRotina = () => {
                   {etapaTela > 0 && <BotaoVoltar
                       onClick={() => {
                         focarDepois.current = true;
+                        setInteragiu(true);
                         setEtapa(etapa - 1);
                       }}
                     />}
