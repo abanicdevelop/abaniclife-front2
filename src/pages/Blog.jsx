@@ -4,7 +4,7 @@ import { articles } from "../data/articles";
 import { Button } from "../components/design-system/Button";
 import { SectionLabel } from "../components/design-system/SectionLabel";
 import { DURACAO } from "../utils/motion";
-import { rotaArtigo } from "../data/rotas";
+import { rotaArtigo, ROTAS } from "../data/rotas";
 
 const tempoDeLeitura = (texto) => Math.max(1, Math.round(texto.replace(/^## .*$/gm, "").trim().split(/\s+/).length / 200));
 
@@ -18,7 +18,7 @@ const linkSublinhado = {
 };
 
 const VoltarAoBlog = () => (
-  <Link to="/#cultura" className="transition-colors hover:text-[var(--abanic-orange)]" style={linkSublinhado}>
+  <Link to={ROTAS.blog} className="transition-colors hover:text-[var(--abanic-orange)]" style={linkSublinhado}>
     ← ABANIC Life
   </Link>
 );

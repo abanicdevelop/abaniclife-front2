@@ -66,6 +66,7 @@ const translations = {
         submenu: [
           { name: "Ativos e benefícios", href: "/ativos" },
           { name: "Escolha inteligente", href: "/escolha-inteligente" },
+          { name: "ABANIC Life", href: "/blog" },
         ],
       },
       {
@@ -108,6 +109,7 @@ const translations = {
         submenu: [
           { name: "Actives and Benefits", href: "/ativos" },
           { name: "Smart Choice", href: "/escolha-inteligente" },
+          { name: "ABANIC Life", href: "/blog" },
         ],
       },
       {

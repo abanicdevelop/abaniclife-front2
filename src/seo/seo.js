@@ -105,6 +105,13 @@ const PAGINAS = {
       },
     ],
   },
+  [ROTAS.blog]: {
+    title: "ABANIC Life: cultura e tendências | ABANIC",
+    description:
+      "Matérias da ABANIC sobre arte, estética contemporânea, autocuidado e estilo de vida: o que inspira a marca e a linha RHADYANCE.",
+    image: og("padrao.jpg"),
+    jsonLd: [migalhas([["Início", "/"], ["ABANIC Life", ROTAS.blog]])],
+  },
   [ROTAS.rotina]: {
     title: "Encontre sua rotina de skincare | ABANIC",
     description:
@@ -179,6 +186,7 @@ const paginaDeArtigo = (a) => ({
       publisher: { "@type": "Organization", name: MARCA, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png` } },
       mainEntityOfPage: `${SITE_URL}/blog/${a.slug}`,
     },
+    migalhas([["Início", "/"], ["ABANIC Life", ROTAS.blog], [a.title, `/blog/${a.slug}`]]),
   ],
 });
 
@@ -219,6 +227,7 @@ export const rotasIndexaveis = () => [
   ROTAS.ativos,
   ROTAS.escolhaInteligente,
   ROTAS.manifesto,
+  ROTAS.blog,
   ...articles.map((a) => `/blog/${a.slug}`),
   ROTAS.faq,
   ROTAS.privacidade,

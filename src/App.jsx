@@ -34,6 +34,7 @@ const loaders = {
   Explore: () => import("./pages/Explore"),
   SmartChoiceSection: () => import("./pages/SmartChoiceSection"),
   BlogPostPage: () => import("./pages/Blog"),
+  Materias: () => import("./pages/Materias"),
   CookiePolicy: () => import("./pages/CookiePolicy"),
   PrivacyPolicy: () => import("./pages/PrivacyPolicy"),
   TermsOfUse: () => import("./pages/TermsOfUse"),
@@ -50,6 +51,7 @@ const BrandAndFounders = lazy(loaders.BrandAndFounders);
 const Faq = lazy(loaders.Faq);
 const Explore = lazy(loaders.Explore);
 const SmartChoiceSection = lazy(loaders.SmartChoiceSection);
+const Materias = lazy(loaders.Materias);
 const BlogPostPage = lazy(loaders.BlogPostPage);
 const CookiePolicy = lazy(loaders.CookiePolicy);
 const PrivacyPolicy = lazy(loaders.PrivacyPolicy);
@@ -115,6 +117,7 @@ const AnimatedRoutes = () => {
             <Route path="/politica-de-cookies" element={<CookiePolicy />} />
             <Route path="/politica-de-privacidade" element={<PrivacyPolicy />} />
             <Route path="/termos-de-uso" element={<TermsOfUse />} />
+            <Route path="/blog" element={<Materias />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
             <Route path="/encontre-sua-rotina" element={<EncontreSuaRotina />} />
             <Route path="/newsletter/:estado" element={<NewsletterStatus />} />
