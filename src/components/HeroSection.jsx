@@ -124,13 +124,18 @@ const HeroSection = () => {
 
             {/* Content */}
             <div className="relative z-10 h-full ">
-              <div className="absolute bottom-[196px] md:bottom-[216px] left-0 right-0 px-4 max-w-4xl mx-auto text-center text-white ">
+              <div className="absolute bottom-[212px] md:bottom-[216px] left-0 right-0 px-4 max-w-4xl mx-auto text-center text-white ">
+                {/* Bloco sólido de proteção, como o manual pede para texto sobre foto (sem degradê):
+                    sobre áreas claras da foto (blazer branco, reflexos) o texto branco caía a 2,5:1 */}
                 <p
-                  className="text-[32px] leading-[1.1] md:text-[32px] lg:text-[44px] mb-0 animate-fade-in-up animation-delay-300"
+                  className="inline-block text-[32px] leading-[1.1] md:text-[32px] lg:text-[44px] mb-0 animate-fade-in-up animation-delay-300"
                   style={{
                     fontFamily: "var(--font-display)",
                     fontWeight: "var(--weight-light)",
                     letterSpacing: "0.02em",
+                    background: "var(--abanic-black)",
+                    color: "var(--abanic-cream)",
+                    padding: "var(--space-2) var(--space-4)",
                   }}
                 >
                   {slide.subtitle}
