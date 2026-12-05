@@ -393,7 +393,7 @@ const Faq = () => {
               aria-hidden="true"
               style={{ position: "absolute", left: "-10000px", width: 1, height: 1, opacity: 0 }}
             />
-            <Input label="Nome" name="nome" placeholder="Seu nome" value={formData.nome} onChange={handleInputChange} error={errosCampos.nome} />
+            <Input label="Nome" name="nome" data-foco-ao-chegar placeholder="Seu nome" value={formData.nome} onChange={handleInputChange} error={errosCampos.nome} />
             <Input label="E-mail" name="email" type="email" placeholder="seu@email.com" value={formData.email} onChange={handleInputChange} error={errosCampos.email} />
             <Input
               label="Telefone ou WhatsApp (opcional)"
