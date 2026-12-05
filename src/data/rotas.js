@@ -9,6 +9,7 @@ export const ROTAS = {
   manifesto: "/manifesto",
   faq: "/faq",
   rotina: "/encontre-sua-rotina",
+  blog: "/blog",
   privacidade: "/politica-de-privacidade",
   cookies: "/politica-de-cookies",
   termos: "/termos-de-uso",

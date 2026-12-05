@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { SectionLabel } from "./design-system/SectionLabel";
 import { articles } from "../data/articles";
 import { DURACAO } from "../utils/motion";
-import { rotaArtigo } from "../data/rotas";
+import { rotaArtigo, ROTAS } from "../data/rotas";
 
 /** Card de matéria no estilo "journal": sem caixa nem sombra, foto quadrada e texto abaixo. */
 export const ArticleCard = ({ article, index = 0 }) => (
@@ -110,6 +110,14 @@ const CultureSection = () => (
           </div>
         ))}
       </div>
+
+      <Link
+        to={ROTAS.blog}
+        className="inline-flex items-center min-h-[44px] mt-8 transition-colors hover:text-[var(--abanic-orange)]"
+        style={{ fontFamily: "var(--font-text)", fontSize: "var(--size-body)", color: "var(--text-body)" }}
+      >
+        <span style={{ borderBottom: "var(--border-hairline) solid var(--abanic-orange)" }}>Ver todas as matérias →</span>
+      </Link>
     </div>
   </section>
 );
