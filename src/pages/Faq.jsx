@@ -18,6 +18,7 @@ import { SectionLabel } from "../components/design-system/SectionLabel";
 import { Input } from "../components/design-system/Input";
 import { Button } from "../components/design-system/Button";
 import { DURACAO } from "../utils/motion";
+import { useRolarAteAncora } from "../utils/useRolarAteAncora";
 import { trackEvent } from "../utils/analytics";
 
 // Formata enquanto a pessoa digita: (11) 98765-4321 ou (11) 3456-7890
@@ -43,6 +44,8 @@ const slugCategoria = (nome) =>
     .replace(/(^-|-$)/g, "");
 
 const Faq = () => {
+  // "Fale conosco" no rodapé e no menu (/faq#fale-conosco) rola até o formulário
+  useRolarAteAncora();
   // Várias respostas podem ficar abertas (antes abrir uma fechava a outra e a página saltava,
   // escondendo a pergunta recém-aberta sob o cabeçalho)
   const [abertas, setAbertas] = useState(() => new Set());
