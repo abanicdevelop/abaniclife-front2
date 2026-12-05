@@ -29,7 +29,7 @@ const HeroSection = () => {
       title: "Explore a Natureza",
       subtitle: "EXPLORE AS POSSIBILIDADES",
       image: Banner1,
-      overlay: "bg-black/30",
+      overlay: "bg-black/45",
       produto: produtoPorId("serum"),
     },
     {
@@ -37,7 +37,7 @@ const HeroSection = () => {
       title: "Cultura e Tendência",
       subtitle: "SUAS MÚLTIPLAS VERSÕES",
       image: Banner3,
-      overlay: "bg-black/40",
+      overlay: "bg-black/45",
       produto: produtoPorId("gel"),
     },
     {
@@ -45,7 +45,7 @@ const HeroSection = () => {
       title: "Beleza Natural",
       subtitle: "E DEIXE-SE SURPREENDER",
       image: Banner2,
-      overlay: "bg-black/35",
+      overlay: "bg-black/45",
       produto: produtoPorId("fps50"),
     },
   ];
