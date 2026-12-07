@@ -6,7 +6,7 @@ export const ativosSaibaMais = {
     titulo: "Extrato de Algas Vermelhas",
     subtitulo: "Glicanos Sulfatados",
     paragrafos: [
-      "O ativo central da linha <b>RHADYANCE</b> é obtido de algas vermelhas que crescem nas águas geladas do Mar Báltico, na Baía de Kassari, na Estônia.",
+      "O ativo central da linha <b>RHADYANCE</b> é obtido de algas vermelhas cuja principal origem são as águas geladas do Mar Báltico, na Baía de Kassari, na Estônia.",
       "Os glicanos sulfatados presentes no ativo têm propriedades hidratantes e antioxidantes.",
       "Em testes ao ingrediente, o ativo estimulou a energia celular e a síntese de ácido hialurônico, reforçou a barreira cutânea e aumentou marcadores ligados à integridade da pele.",
     ],
@@ -15,7 +15,7 @@ export const ativosSaibaMais = {
     titulo: "Extrato de Flor de Margarida",
     cientifico: "Bellis perennis",
     paragrafos: [
-      "A <em>Bellis perennis</em> é uma das plantas mais antigas da botânica europeia. O extrato de suas flores é rico em saponinas, flavonoides e polifenóis, com ação sobre a pigmentação.",
+      "A <em>Bellis perennis</em> é uma planta usada há séculos na medicina tradicional europeia. Suas flores são ricas em compostos fenólicos, como flavonoides e ácidos fenólicos, além de saponinas triterpênicas.",
       "Em testes ao ingrediente, o extrato reduziu o sinal que ativa a produção de manchas (ET-1), a ação do hormônio que acelera a pigmentação (α-MSH), a produção e a atividade da tirosinase e a transferência do pigmento para a superfície da pele.",
     ],
   },
@@ -25,8 +25,8 @@ export const ativosSaibaMais = {
     paragrafos: [
       "Conhecida na tradição chinesa como Wu-Zhu-Yu, a <em>Evodia rutaecarpa</em> cresce na província de Jiangxi, no sul da China.",
       "Seus frutos concentram flavonoides com atividade antioxidante, ácidos graxos e dois alcaloides: a rutaecarpina e a evodiamina.",
-      "A rutaecarpina estimula o óxido nítrico, que dilata os pequenos vasos e leva mais oxigênio e nutrientes às células. Isso aparece na superfície como viço, luminosidade e tom mais uniforme.",
-      "Em estudo duplo-cego, a avaliação dermatológica mostrou melhora da radiância, da homogeneidade de tom e da textura da pele.",
+      "A rutaecarpina estimula o óxido nítrico, que dilata os pequenos vasos e leva mais oxigênio e nutrientes às células. Isso se reflete em viço e luminosidade.",
+      "Em estudo duplo-cego, a avaliação dermatológica mostrou melhora da radiância, da luminosidade e da textura da pele.",
     ],
   },
   "Alga Arco-Íris": {

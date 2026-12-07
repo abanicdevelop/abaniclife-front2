@@ -30,7 +30,7 @@ const sectionsData = [
         id: "rhodophytas1",
         title: "Origem e composição",
         text: [
-          `<p>O ativo central da linha <b>RHADYANCE</b> é obtido de algas vermelhas, do filo Rhodophyta, que crescem nas águas geladas do Mar Báltico, na Baía de Kassari, na Estônia. A baía faz parte da rede europeia de áreas protegidas NATURA 2000 e da reserva da biosfera do arquipélago oeste da Estônia.</p>
+          `<p>O ativo central da linha <b>RHADYANCE</b> é obtido de algas vermelhas, do filo Rhodophyta, cuja principal origem são as águas geladas do Mar Báltico, na Baía de Kassari, na Estônia. A baía faz parte da rede europeia de áreas protegidas NATURA 2000 e da reserva da biosfera do arquipélago oeste da Estônia.</p>
           <p>A colheita segue o mesmo método tradicional desde 1966, com cotas definidas e controladas pelo Instituto Marinho local, o que preserva o equilíbrio da baía ano após ano.</p>
           <p>Essas algas são ricas em carragenana, um polissacarídeo sulfatado, ou seja, uma molécula com grupos sulfato em sua estrutura (Nécas e Bartosikova, 2013).</p>
           <p>Depois de colhidas, as algas passam por extração em água quente. Em seguida, a carragenana é quebrada de forma controlada em moléculas menores, por um processo patenteado, e depois purificada e padronizada. O resultado é um extrato solúvel em água, rico em glicanos sulfatados.</p>
@@ -69,11 +69,10 @@ const sectionsData = [
         title: "Referências",
         text: [
           `<p>BERTHON, J. Y. <em>et al.</em> Marine algae as attractive source to skin care. <em>Free Radical Research</em>, v. 51, n. 6, p. 555–567, 2017.</p>
-    <p>HU, Y. <em>et al.</em> Antioxidant activities of sulfated polysaccharides from seaweeds. <em>Food Chemistry</em>, 2020.</p>
-    <p>MUTHUKUMAR, J. <em>et al.</em> Seaweed polysaccharides: structure, biological activity and applications. <em>Carbohydrate Polymers</em>, 2021.</p>
+    <p>MUTHUKUMAR, J.; CHIDAMBARAM, R.; SUKUMARAN, S. Sulfated polysaccharides and its commercial applications in food industries — a review. <em>Journal of Food Science and Technology</em>, v. 58, n. 7, p. 2453–2466, 2021.</p>
     <p>NÉCAS, J.; BARTOSIKOVA, L. Carrageenan: a review. <em>Veterinarni Medicina</em>, v. 58, n. 4, p. 187–205, 2013.</p>
     <p>PANGESTUTI, R. <em>et al.</em> Photoprotective substances derived from marine algae. <em>Marine Drugs</em>, v. 16, n. 11, p. 399, 2018.</p>
-    <p>SOKOLOVA, E. V. <em>et al.</em> Structural, physical-chemical characteristics and antioxidant activity of carrageenans from red algae. <em>Biochemistry</em>, v. 76, n. 7, p. 777–786, 2011.</p>
+    <p>SOKOLOVA, E. V. <em>et al.</em> In vitro and ex vivo studies of antioxidant activity of carrageenans, sulfated polysaccharides from red algae. <em>Bulletin of Experimental Biology and Medicine</em>, v. 150, n. 4, p. 426–428, 2011.</p>
     <p><em>Estudos conduzidos pelo fabricante do ativo (Codif Technologie Naturelle): dados não publicados, disponíveis mediante solicitação.</em></p>`,
         ],
       },
@@ -105,7 +104,7 @@ const sectionsData = [
         title: "Entendendo a origem das manchas na pele",
         text: [
           `<p>Quando a pele é exposta à radiação UV, os queratinócitos, células que compõem a camada mais externa da epiderme, ativam o gene POMC (pró-opiomelanocortina). Esse gene dá origem a uma cascata que produz o hormônio α-MSH. Ao se encaixar no receptor MC1R dos melanócitos, o α-MSH aciona a produção de melanina, a resposta de defesa da pele ao sol (Schauer et al., 1994; García-Borrón et al., 2014).</p>
-          <p>Quando esse sinal é ativado de forma contínua, o resultado são manchas, tom irregular e pigmentação acumulada.</p>
+          <p>Quando esse sinal é ativado de forma contínua, o resultado são manchas e pigmentação irregular e acumulada.</p>
           <p>O que torna este extrato cientificamente relevante é atuar em seis pontos distintos dessa cascata ao mesmo tempo: do sinal que inicia a pigmentação até a degradação do pigmento que já chegou à superfície da pele.</p>`,
         ],
       },
@@ -117,7 +116,7 @@ const sectionsData = [
           <p><b>1. Interrompe o sinal que ativa a produção de manchas</b><br>Antes que o melanócito receba qualquer instrução, o extrato reduz, nos queratinócitos, a expressão do gene POMC, precursor do α-MSH. Com menos α-MSH disponível, a produção de melanina é menos ativada. E mesmo que o α-MSH seja produzido, o extrato estimula a ASP, uma proteína que compete pelo mesmo receptor nos melanócitos e impede que o α-MSH se encaixe e acione a produção de pigmento.</p>
           <p><b>2. Bloqueia a produção e a maturação da melanina</b><br>Dentro do melanócito, o extrato atua em duas etapas. Reduz a expressão da PMEL17, proteína responsável pela maturação dos melanossomos, as estruturas que produzem e carregam o pigmento: sem maturar, eles não sintetizam melanina. E estimula o gene DKK1, que freia a tirosinase, a enzima central da produção de melanina.</p>
           <p><b>3. Controla o pigmento que chega à superfície</b><br>Mesmo que o pigmento seja produzido, o extrato reduz a SCTE, enzima da camada mais externa da pele que facilita a absorção dos melanossomos pelos queratinócitos. Assim, desacelera a transferência do pigmento para as células da superfície.</p>
-          <p><b>4. Degrada o pigmento já formado</b><br>As catepsinas são enzimas que participam da degradação dos melanossomos na epiderme (Homma et al., 2018; Kim et al., 2021). A exposição aos raios UV reduz a catepsina L2. O extrato estimula sua expressão, ajudando a pele a degradar o pigmento já existente. Agindo nos seis pontos da cascata, o extrato reduziu a quantidade de melanina na epiderme.</p>`,
+          <p><b>4. Degrada o pigmento já formado</b><br>As catepsinas são enzimas que participam da degradação dos melanossomos na epiderme (Homma et al., 2018; Kim et al., 2021). A exposição aos raios UV reduz a catepsina L2. O extrato estimula sua expressão, ajudando a pele a degradar o pigmento já existente. Com isso, o extrato completa sua atuação nos seis pontos da cascata de pigmentação.</p>`,
         ],
       },
       {
@@ -156,7 +155,7 @@ const sectionsData = [
         id: "bellis1",
         title: "Origem e composição",
         text: [
-          `<p>A <em>Bellis perennis</em>, da família Asteraceae, é uma das plantas mais antigas da botânica europeia. O extrato de suas flores é rico em saponinas, flavonoides e polifenóis, com ação sobre a pigmentação.</p>
+          `<p>A <em>Bellis perennis</em>, da família Asteraceae, é uma planta usada há séculos na medicina tradicional europeia. Suas flores são ricas em compostos fenólicos, como flavonoides e ácidos fenólicos, além de saponinas triterpênicas (Siatka &amp; Kašparová, 2010; Albien &amp; Stark, 2023).</p>
           <p>As flores vêm de cultivo orgânico, e o ativo tem as certificações ECOCERT Greenlife, NATRUE e COSMOS.</p>`,
         ],
       },
@@ -166,9 +165,9 @@ const sectionsData = [
         text: [
           `<p>A melanina é o pigmento natural da pele. Ela é produzida pelos melanócitos, células que ficam na camada mais profunda da epiderme e têm uma função essencial: proteger o DNA das células contra a radiação ultravioleta.</p>
           <p>Cada melanócito age como um pequeno distribuidor. Ele produz o pigmento, guarda-o em estruturas chamadas melanossomos e as entrega às células vizinhas, os queratinócitos. À medida que se renovam e sobem em direção à superfície, os queratinócitos levam esse pigmento consigo, e é ele que vemos como a cor da pele.</p>
-          <p>Quando a exposição solar acumulada ou as variações hormonais desregulam esse processo, surgem as manchas e o tom irregular (Hearing, 2011).</p>
+          <p>Quando a exposição solar acumulada ou as variações hormonais desregulam esse processo, surgem as manchas e a pigmentação irregular (Hearing, 2011).</p>
           <p>No centro de tudo está a tirosinase, a enzima-chave da pigmentação. Sem ela, a melanina não é produzida (Chang, 2009).</p>
-          <p>O que torna este extrato cientificamente relevante é atuar em cinco pontos dessa cadeia ao mesmo tempo.</p>`,
+          <p>O que torna este extrato cientificamente relevante é atuar em cinco pontos dessa cadeia ao mesmo tempo, algo incomum entre ativos clareadores de origem natural.</p>`,
         ],
       },
       {
@@ -179,7 +178,7 @@ const sectionsData = [
           <p><b>1. Bloqueio do sinal que ativa a produção de manchas</b><br>Quando a pele é exposta à radiação UV, os queratinócitos liberam um mensageiro chamado endotelina-1 (ET-1), que instrui os melanócitos a produzir mais pigmento. Quando esse sinal fica ativo de forma contínua, as manchas se tornam duradouras (Imokawa et al., 1992; Tada et al., 1998). O extrato reduziu a produção desse mensageiro nos queratinócitos, interrompendo o sinal antes que ele chegue aos melanócitos.</p>
           <p><b>2. Bloqueio do hormônio que acelera a pigmentação</b><br>O hormônio α-MSH age como uma chave: ao se encaixar no receptor MC1R do melanócito, aciona uma produção maior de melanina (García-Borrón et al., 2014). O extrato reduziu a capacidade desse hormônio de se encaixar no receptor.</p>
           <p><b>3. Redução da tirosinase</b><br>Dentro do melanócito, o extrato atua em dois pontos: reduz a produção da tirosinase e reduz a sua atividade. Com menos tirosinase ativa, a síntese de melanina não avança, e o extrato diminuiu a quantidade de melanina produzida pelos melanócitos.</p>
-          <p><b>4. Menos pigmento na superfície da pele</b><br>Mesmo produzida, a melanina só altera a aparência da pele se for transferida do melanócito para os queratinócitos (Seiberg et al., 2000; Seiberg, 2001). O extrato reduziu essa transferência, diminuindo a quantidade de pigmento que chega à superfície.</p>
+          <p><b>4. Menos pigmento na superfície da pele</b><br>Mesmo produzida, a melanina só altera a aparência da pele se for transferida do melanócito para os queratinócitos (Seiberg et al., 2000; Scott et al., 2001). O extrato reduziu essa transferência, diminuindo a quantidade de pigmento que chega à superfície.</p>
           <p>O extrato também foi avaliado quanto ao seu potencial de ação sobre manchas decorrentes da exposição solar acumulada, com avaliação instrumental da pigmentação.</p>`,
         ],
       },
@@ -187,14 +186,16 @@ const sectionsData = [
         id: "bellis_referencias",
         title: "Referências",
         text: [
-          `<p>CHANG, T. S. An updated review of tyrosinase inhibitors. <em>International Journal of Molecular Sciences</em>, v. 10, n. 6, p. 2440–2475, 2009.</p>
-    <p>GARCÍA-BORRÓN, J. C.; ABDEL-MALEK, Z.; JIMÉNEZ-CERVANTES, C. MC1R, the cAMP pathway, and the response to solar UV: extending the horizon beyond pigmentation. <em>Pigment Cell &amp; Melanoma Research</em>, v. 27, n. 5, p. 699–720, 2014.</p>
-    <p>HEARING, V. J. Determination of melanin synthetic pathways. <em>Journal of Investigative Dermatology</em>, v. 131, n. E1, p. E8–E11, 2011.</p>
+          `<p>ALBIEN, A.-L.; STARK, T. D. (Bio)active compounds in daisy flower (<em>Bellis perennis</em>). <em>Molecules</em>, v. 28, n. 23, 7716, 2023.</p>
+    <p>CHANG, T. S. An updated review of tyrosinase inhibitors. <em>International Journal of Molecular Sciences</em>, v. 10, n. 6, p. 2440–2475, 2009.</p>
+    <p>GARCÍA-BORRÓN, J. C. <em>et al.</em> MC1R, the cAMP pathway, and the response to solar UV: extending the horizon beyond pigmentation. <em>Pigment Cell &amp; Melanoma Research</em>, v. 27, n. 5, p. 699–720, 2014.</p>
+    <p>HEARING, V. J. Determination of melanin synthetic pathways. <em>Journal of Investigative Dermatology</em>, v. 131, p. E8–E11, 2011.</p>
     <p>IMOKAWA, G. <em>et al.</em> Endothelins secreted from human keratinocytes are intrinsic mitogens for human melanocytes. <em>Journal of Biological Chemistry</em>, v. 267, n. 34, p. 24675–24680, 1992.</p>
+    <p>SCOTT, G. <em>et al.</em> Keratinocyte-melanocyte interactions during melanosome transfer. <em>Journal of Investigative Dermatology</em>, v. 117, n. 5, p. 1109–1115, 2001.</p>
     <p>SEIBERG, M. <em>et al.</em> Inhibition of melanosome transfer results in skin lightening. <em>Journal of Investigative Dermatology</em>, v. 115, n. 2, p. 162–167, 2000.</p>
-    <p>SEIBERG, M. Keratinocyte-melanocyte interactions during melanosome transfer. <em>Pigment Cell Research</em>, v. 14, n. 4, p. 236–242, 2001.</p>
-    <p>TADA, A. <em>et al.</em> Endothelin-1 is a paracrine growth factor that modulates melanogenesis of human melanocytes and participates in their responses to ultraviolet radiation. <em>Cell Growth &amp; Differentiation</em>, v. 9, n. 7, p. 575–584, 1998.</p>
-    <p><em>Estudos conduzidos pelo fabricante do ativo (CLR Berlin): dados não publicados, disponíveis mediante solicitação.</em></p>`,
+    <p>SIATKA, T.; KAŠPAROVÁ, M. Seasonal variation in total phenolic and flavonoid contents and DPPH scavenging activity of <em>Bellis perennis</em> L. flowers. <em>Molecules</em>, v. 15, n. 12, p. 9450–9461, 2010.</p>
+    <p>TADA, A. <em>et al.</em> Endothelin-1 is a paracrine growth factor that modulates melanogenesis of human melanocytes. <em>Cell Growth &amp; Differentiation</em>, v. 9, n. 7, p. 575–584, 1998.</p>
+    <p><em>Estudos conduzidos pelo fabricante do ativo (CLR): dados não publicados, disponíveis mediante solicitação.</em></p>`,
         ],
       },
     ],
@@ -232,7 +233,7 @@ const sectionsData = [
         title: "Mais oxigênio e nutrientes para a pele",
         text: [
           `<p>O óxido nítrico tem papel central na microcirculação: é ele que sinaliza aos pequenos vasos que devem se dilatar (Holowatz et al., 2010).</p>
-          <p>A rutaecarpina estimula a produção de óxido nítrico nas células que revestem os vasos, por meio da ativação da enzima eNOS (óxido nítrico sintase endotelial) (Lee et al., 2021). Os vasos se dilatam, o fluxo sanguíneo aumenta e mais oxigênio e nutrientes chegam às células. A pele recebe o que precisa para funcionar bem, e isso aparece na superfície como viço, luminosidade e tom mais uniforme.</p>`,
+          <p>A rutaecarpina estimula a produção de óxido nítrico nas células que revestem os vasos, por meio da ativação da enzima eNOS (óxido nítrico sintase endotelial) (Lee et al., 2021). Os vasos se dilatam, o fluxo sanguíneo aumenta e mais oxigênio e nutrientes chegam às células. A pele recebe o que precisa para funcionar bem, e isso se reflete em viço e luminosidade.</p>`,
         ],
       },
       {
@@ -243,7 +244,7 @@ const sectionsData = [
           <p><b>1. Estímulo ao óxido nítrico</b><br>Em células dos vasos da pele humana, o extrato aumentou a liberação de óxido nítrico.</p>
           <p><b>2. Dilatação dos pequenos vasos</b><br>Em fragmentos de pele humana mantidos em laboratório, a aplicação do extrato em gel provocou a dilatação dos vasos da pele, por meio do óxido nítrico. O teste também mostrou que, na formulação, o ativo chega aos vasos.</p>
           <p><b>3. Mais fluxo sanguíneo</b><br>Em voluntárias que aplicaram o extrato em metade do rosto por 28 dias, a imagem por Doppler a laser mostrou aumento do fluxo sanguíneo na pele, em comparação com o placebo.</p>
-          <p><b>4. Pele mais radiante</b><br>Em estudo duplo-cego com voluntárias de tez opaca, comparado ao placebo, a avaliação instrumental mostrou melhora da cor, do brilho e da luminosidade da pele após 28 dias. Na avaliação dermatológica, melhoraram todos os critérios ligados a uma pele radiante, incluindo radiância, homogeneidade de tom e textura. Na autoavaliação, as voluntárias perceberam a pele menos opaca, mais radiante e com brilho saudável.</p>`,
+          <p><b>4. Pele mais radiante</b><br>Em estudo duplo-cego com voluntárias de tez opaca, comparado ao placebo, a avaliação instrumental mostrou melhora da cor, do brilho e da luminosidade da pele após 28 dias. Na avaliação dermatológica, melhoraram todos os critérios ligados a uma pele radiante, incluindo radiância, luminosidade e textura. Na autoavaliação, as voluntárias perceberam a pele menos opaca, mais radiante e com brilho saudável.</p>`,
         ],
       },
       {
