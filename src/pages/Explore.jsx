@@ -10,6 +10,7 @@ import HeroAtivos from "../assets/products/principios-ativos.webp";
 import rhodophytas from "../assets/explore/rhodophytas.webp";
 import bellis from "../assets/explore/belis.webp";
 import evodia from "../assets/explore/evodia.webp";
+import cystoseira from "../assets/explore/cystoseira.webp";
 import { DURACAO } from "../utils/motion";
 import { rotaProduto } from "../data/rotas";
 
@@ -23,56 +24,119 @@ const sectionsData = [
     origem: "Mar Báltico · Baía de Kassari, Estônia",
     beneficio: "Hidratação e defesa antioxidante",
     image: rhodophytas,
+    alt: "Pôr do sol sobre águas calmas e pedras arredondadas no Mar Báltico",
     items: [
       {
         id: "rhodophytas1",
         title: "Origem e composição",
         text: [
-          "<p>As algas vermelhas usadas na linha <b>RHADYANCE</b> pertencem ao filo Rhodophyta e são encontradas nas águas geladas do Mar Báltico, na Europa, mais especificamente na Baía de Kassari, na Estônia.<br><br>Sua colheita é realizada de maneira tradicional e sustentável, praticada da mesma forma desde 1966, com cotas estabelecidas e regulamentadas pelo Instituto Marinho local.<br><br>Presente nessa alga, encontra-se a carragenana, um polissacarídeo sulfatado, estrutura molecular que contém grupos sulfato em sua composição (Nécas e Bartosikova, 2013).<br><br>Após a colheita, as algas vermelhas passam por um processo de extração em água, seguido pelo processo de quebra controlada em moléculas menores, purificação e padronização, resultando em um extrato hidrossolúvel rico em glicanos sulfatados.<br><br>A literatura científica associa às carragenanas, estrutura da qual derivam os glicanos sulfatados presentes no ativo, propriedades antioxidantes e hidratantes.</p>",
+          `<p>O ativo central da linha <b>RHADYANCE</b> é obtido de algas vermelhas, do filo Rhodophyta, cuja principal origem são as águas geladas do Mar Báltico, na Baía de Kassari, na Estônia. A baía faz parte da rede europeia de áreas protegidas NATURA 2000 e da reserva da biosfera do arquipélago oeste da Estônia.</p>
+          <p>A colheita segue o mesmo método tradicional desde 1966, com cotas definidas e controladas pelo Instituto Marinho local, o que preserva o equilíbrio da baía ano após ano.</p>
+          <p>Essas algas são ricas em carragenana, um polissacarídeo sulfatado, ou seja, uma molécula com grupos sulfato em sua estrutura (Nécas e Bartosikova, 2013).</p>
+          <p>Depois de colhidas, as algas passam por extração em água quente. Em seguida, a carragenana é quebrada de forma controlada em moléculas menores, por um processo patenteado, e depois purificada e padronizada. O resultado é um extrato solúvel em água, rico em glicanos sulfatados.</p>
+          <p>A literatura científica associa às carragenanas, estrutura da qual derivam esses glicanos, propriedades hidratantes e antioxidantes.</p>`,
         ],
       },
       {
         id: "rhodophytas2",
         title: "Hidratação que começa na estrutura molecular",
         text: [
-          "<p>Os <b>glicanos sulfatados</b> possuem grupos hidroxila e sulfato em sua estrutura molecular que apresentam elevada capacidade de interação com moléculas de água, favorecendo a retenção hídrica na superfície cutânea (Muthukumar et al., 2021).<br><br>Em estudo <em>in vivo</em> conduzido pelo fabricante, a aplicação tópica do ativo demonstrou aumento significativo do nível de hidratação da pele, avaliado por mensuração instrumental e por avaliação clínica.</p>",
+          `<p>Os <b>glicanos sulfatados</b> têm, em sua estrutura, grupos hidroxila e sulfato que atraem e retêm moléculas de água, o que favorece a hidratação da superfície da pele (Muthukumar et al., 2021).</p>
+          <p>Em estudo <em>in vivo</em>, a aplicação do ativo aumentou de forma significativa a hidratação da pele logo após a aplicação, segundo medição instrumental e avaliação clínica. Após 14 dias de uso, a avaliação clínica mostrou a pele mais lisa, macia e com aspecto mais preenchido.</p>`,
         ],
       },
       {
         id: "rhodophytas3",
         title: "Defesa antioxidante",
         text: [
-          "<p>As carragenanas, estrutura da qual derivam os glicanos sulfatados, são reconhecidas na literatura científica por apresentar atividade antioxidante e capacidade de neutralizar radicais livres (Pangestuti et al., 2018).<br><br>Estudos demonstraram que atuam por dois mecanismos diretos: inibição de radicais hidroxila e superóxido, espécies reativas envolvidas na oxidação de lipídios, proteínas e DNA celular; e potencialização da atividade da superóxido dismutase (SOD), principal enzima antioxidante endógena das células da pele (Berthon et al., 2017; Sokolova et al., 2011; Hu et al., 2020).</p>",
+          `<p>As carragenanas, estrutura da qual derivam os glicanos sulfatados, são reconhecidas na literatura científica pela atividade antioxidante e pela capacidade de neutralizar radicais livres (Pangestuti et al., 2018).</p>
+          <p>Estudos com carragenanas descrevem dois mecanismos. Elas neutralizam os radicais hidroxila e superóxido, moléculas reativas que oxidam lipídios, proteínas e o DNA das células. E elas reforçam a atividade da superóxido dismutase (SOD), principal enzima antioxidante produzida pelas próprias células da pele (Berthon et al., 2017; Sokolova et al., 2011).</p>`,
         ],
       },
       {
         id: "rhodophytas4",
         title: "O que os estudos mostram",
         text: [
-          "<p><em>Os resultados a seguir foram obtidos em estudos conduzidos pelo fabricante do ativo.</em><br><br><b>Estímulo à síntese de ácido hialurônico</b><br>O ácido hialurônico é uma molécula naturalmente presente na pele, responsável por reter água no interior da derme. Em estudo <em>in vitro</em> com explantes de pele humana, o ativo demonstrou potencial de estímulo à síntese de ácido hialurônico dérmico, molécula associada à reserva hídrica e ao aspecto de volume e densidade cutânea.<br><br><b>Suporte à atividade mitocondrial</b><br>As mitocôndrias regulam a produção de energia celular, essencial para os processos de renovação e manutenção da pele. Em modelo <em>in vitro</em> com fibroblastos dérmicos humanos, o ativo demonstrou potencial de estímulo à atividade mitocondrial, avaliada por meio da síntese de ATP.<br><br><b>Reforço da barreira cutânea</b><br>A pele possui proteínas responsáveis pela coesão celular e pela organização da camada córnea, que limitam a perda de água. Em modelo <em>in vitro</em>, o ativo demonstrou aumento da expressão de proteínas estruturais associadas à integridade da barreira — entre elas a Catenina alfa-1 e a Calmodulina-like 5.<br><br><b>Suporte à regeneração cutânea</b><br>O Fator de Crescimento Epidérmico (EGF) participa dos processos de divisão e migração celular. A Integrina alfa-2 (ITGA2) atua como receptor para proteínas estruturais como colágeno e laminina, envolvidas na coesão entre as camadas da pele. Em estudo <em>in vitro</em>, o ativo demonstrou potencial de aumento da expressão desses dois marcadores associados à regeneração e à integridade cutânea.</p>",
+          `<p><em>Os resultados a seguir foram obtidos em testes ao ingrediente.</em></p>
+          <p><b>1. Estímulo à energia celular</b><br>As mitocôndrias produzem a energia de que as células precisam para manter a pele funcionando bem. Em células da pele humana, o ativo estimulou a atividade das mitocôndrias, medida pela produção de ATP, a molécula de energia da célula.</p>
+          <p><b>2. Estímulo à síntese de ácido hialurônico</b><br>O ácido hialurônico está presente naturalmente na pele e funciona como sua reserva de água. Em fragmentos de pele humana mantidos em laboratório, o ativo aumentou a síntese de ácido hialurônico.</p>
+          <p><b>3. Reforço da barreira cutânea</b><br>A barreira da pele depende de proteínas que mantêm as células da superfície unidas e organizam a camada mais externa, limitando a perda de água. Em pele reconstituída em laboratório, o ativo aumentou a expressão de nove dessas proteínas. Entre elas estão as que unem as células, como a catenina alfa-1 e a desmogleína 1, e as que estruturam a camada mais externa da pele, como a loricrina e a calmodulina-like 5.</p>
+          <p><b>4. Integridade da pele</b><br>A integrina alfa-2 (ITGA2) é um receptor de colágeno e laminina que ajuda a manter as camadas da pele unidas. O fator de crescimento epidérmico (EGF) participa da manutenção das células da superfície. Em pele reconstituída em laboratório, o ativo aumentou a expressão desses dois marcadores, ligados à integridade da pele.</p>`,
         ],
       },
       {
         id: "rhodophytas_referencias",
         title: "Referências",
         text: [
-          `
-
-    <p>BERTHON, J. Y. <em>et al.</em> Marine algae as attractive source to skin care. <em>Free Radical Research</em>, v. 51, n. 6, p. 555–567, 2017.<br><br></p>
-
-    <p>HU, Y. <em>et al.</em> Antioxidant activities of sulfated polysaccharides from seaweeds. <em>Food Chemistry</em>, 2020.<br><br></p>
-
-    <p>MUTHUKUMAR, J. <em>et al.</em> Seaweed polysaccharides: structure, biological activity and applications. <em>Carbohydrate Polymers</em>, 2021.<br><br></p>
-
-    <p>NÉCAS, J.; BARTOSIKOVA, L. Carrageenan: a review. <em>Veterinarni Medicina</em>, v. 58, n. 4, p. 187–205, 2013.<br><br></p>
-
-    <p>PANGESTUTI, R. <em>et al.</em> Photoprotective substances derived from marine algae. <em>Marine Drugs</em>, v. 16, n. 11, p. 399, 2018.<br><br></p>
-
-    <p>SOKOLOVA, E. V. <em>et al.</em> Structural, physical-chemical characteristics and antioxidant activity of carrageenans from red algae. <em>Biochemistry</em>, v. 76, n. 7, p. 777–786, 2011.<br><br></p>
-
-    <p><em>Estudos conduzidos pelo fabricante do ativo (Codif Technologie Naturelle): dados não publicados, disponíveis mediante solicitação.</em><br><br></p>
-
-    <p>FIGURA 1: © fotoman-kharkov/Getty Image. Acessado em agosto de 2025. Disponível em: https://peapix.com/bing/39853.<br><br></p>`,
+          `<p>BERTHON, J. Y. <em>et al.</em> Marine algae as attractive source to skin care. <em>Free Radical Research</em>, v. 51, n. 6, p. 555–567, 2017.</p>
+    <p>MUTHUKUMAR, J.; CHIDAMBARAM, R.; SUKUMARAN, S. Sulfated polysaccharides and its commercial applications in food industries — a review. <em>Journal of Food Science and Technology</em>, v. 58, n. 7, p. 2453–2466, 2021.</p>
+    <p>NÉCAS, J.; BARTOSIKOVA, L. Carrageenan: a review. <em>Veterinarni Medicina</em>, v. 58, n. 4, p. 187–205, 2013.</p>
+    <p>PANGESTUTI, R. <em>et al.</em> Photoprotective substances derived from marine algae. <em>Marine Drugs</em>, v. 16, n. 11, p. 399, 2018.</p>
+    <p>SOKOLOVA, E. V. <em>et al.</em> In vitro and ex vivo studies of antioxidant activity of carrageenans, sulfated polysaccharides from red algae. <em>Bulletin of Experimental Biology and Medicine</em>, v. 150, n. 4, p. 426–428, 2011.</p>
+    <p><em>Estudos conduzidos pelo fabricante do ativo (Codif Technologie Naturelle): dados não publicados, disponíveis mediante solicitação.</em></p>`,
+        ],
+      },
+    ],
+  },
+  {
+    id: "cystoseira",
+    title: "Cystoseira tamariscifolia - Alga arco-íris",
+    nome: "Alga Arco-Íris",
+    chave: "Alga Arco-Íris",
+    cientifico: "Cystoseira tamariscifolia",
+    origem: "Bretanha, França · Ilha de Maudez e Ponta de Penn Lann",
+    beneficio: "Uniformiza o tom e reduz manchas",
+    image: cystoseira,
+    alt: "Passagem de pedras e algas que se abre no mar na maré baixa, até uma pequena ilha",
+    items: [
+      {
+        id: "cystoseira1",
+        title: "Origem e composição",
+        text: [
+          `<p>Na costa atlântica da Bretanha francesa, entre a Ilha de Maudez e a Ponta de Penn Lann, uma passagem se abre entre as rochas na maré baixa. Ali fica uma área de colheita de algas única, com ecossistemas próprios, onde vive a <em>Cystoseira tamariscifolia</em>, a alga arco-íris.</p>
+          <p>O nome tem origem na própria alga: quando submersa, ela se torna iridescente e muda de cor, do verde ao violeta, passando pelo azul. Essa propriedade é uma adaptação à luz, que varia com as marés e a profundidade da água. Pequenas esferas de lipídios, organizadas como cristais fotônicos dentro de suas células, difundem a luz para garantir a fotossíntese mesmo nas condições mais difíceis (Lopez-Garcia et al., 2018).</p>
+          <p>A colheita é 100% manual. Apenas os brotos do ano são cortados, à faca, para favorecer a regeneração natural da alga e reduzir o desperdício. A área de colheita é aprovada pela Ecocert/COSMOS, e a alga tem grau orgânico.</p>
+          <p>Do extrato da alga, obtido por um processo enzimático patenteado, resulta um concentrado celular com ação clareadora.</p>`,
+        ],
+      },
+      {
+        id: "cystoseira2",
+        title: "Entendendo a origem das manchas na pele",
+        text: [
+          `<p>Quando a pele é exposta à radiação UV, os queratinócitos, células que compõem a camada mais externa da epiderme, ativam o gene POMC (pró-opiomelanocortina). Esse gene dá origem a uma cascata que produz o hormônio α-MSH. Ao se encaixar no receptor MC1R dos melanócitos, o α-MSH aciona a produção de melanina, a resposta de defesa da pele ao sol (Schauer et al., 1994; García-Borrón et al., 2014).</p>
+          <p>Quando esse sinal é ativado de forma contínua, o resultado são manchas e pigmentação irregular e acumulada.</p>
+          <p>O que torna este extrato cientificamente relevante é atuar em seis pontos distintos dessa cascata ao mesmo tempo: do sinal que inicia a pigmentação até a degradação do pigmento que já chegou à superfície da pele.</p>`,
+        ],
+      },
+      {
+        id: "cystoseira3",
+        title: "O que os estudos mostram",
+        text: [
+          `<p><em>Os resultados a seguir foram obtidos em testes ao ingrediente.</em></p>
+          <p><b>1. Interrompe o sinal que ativa a produção de manchas</b><br>Antes que o melanócito receba qualquer instrução, o extrato reduz, nos queratinócitos, a expressão do gene POMC, precursor do α-MSH. Com menos α-MSH disponível, a produção de melanina é menos ativada. E mesmo que o α-MSH seja produzido, o extrato estimula a ASP, uma proteína que compete pelo mesmo receptor nos melanócitos e impede que o α-MSH se encaixe e acione a produção de pigmento.</p>
+          <p><b>2. Bloqueia a produção e a maturação da melanina</b><br>Dentro do melanócito, o extrato atua em duas etapas. Reduz a expressão da PMEL17, proteína responsável pela maturação dos melanossomos, as estruturas que produzem e carregam o pigmento: sem maturar, eles não sintetizam melanina. E estimula o gene DKK1, que freia a tirosinase, a enzima central da produção de melanina.</p>
+          <p><b>3. Controla o pigmento que chega à superfície</b><br>Mesmo que o pigmento seja produzido, o extrato reduz a SCTE, enzima da camada mais externa da pele que facilita a absorção dos melanossomos pelos queratinócitos. Assim, desacelera a transferência do pigmento para as células da superfície.</p>
+          <p><b>4. Degrada o pigmento já formado</b><br>As catepsinas são enzimas que participam da degradação dos melanossomos na epiderme (Homma et al., 2018; Kim et al., 2021). A exposição aos raios UV reduz a catepsina L2. O extrato estimula sua expressão, ajudando a pele a degradar o pigmento já existente. Com isso, o extrato completa sua atuação nos seis pontos da cascata de pigmentação.</p>`,
+        ],
+      },
+      {
+        id: "cystoseira4",
+        title: "Proteção contra a luz azul",
+        text: [
+          `<p>A luz azul emitida por telas e dispositivos eletrônicos induz estresse oxidativo e danos ao DNA das células da pele (Chamayou-Robert et al., 2022). Em células da pele expostas à luz azul, o extrato preservou a viabilidade celular.</p>`,
+        ],
+      },
+      {
+        id: "cystoseira_referencias",
+        title: "Referências",
+        text: [
+          `<p>CHAMAYOU-ROBERT, C. <em>et al.</em> Blue light induces DNA damage in normal human skin keratinocytes. <em>Photodermatology, Photoimmunology &amp; Photomedicine</em>, v. 38, n. 1, p. 69–75, 2022.</p>
+    <p>GARCÍA-BORRÓN, J. C. <em>et al.</em> MC1R, the cAMP pathway, and the response to solar UV: extending the horizon beyond pigmentation. <em>Pigment Cell &amp; Melanoma Research</em>, v. 27, n. 5, p. 699–720, 2014.</p>
+    <p>HOMMA, T. <em>et al.</em> Melanosome degradation in epidermal keratinocytes related to lysosomal protease cathepsin V. <em>Biochemical and Biophysical Research Communications</em>, v. 500, n. 2, p. 339–343, 2018.</p>
+    <p>KIM, J. Y. <em>et al.</em> Cathepsin L, a target of hypoxia-inducible factor-1-α, is involved in melanosome degradation in melanocytes. <em>International Journal of Molecular Sciences</em>, v. 22, n. 16, p. 8596, 2021.</p>
+    <p>LOPEZ-GARCIA, M. <em>et al.</em> Light-induced dynamic structural color by intracellular 3D photonic crystals in brown algae. <em>Science Advances</em>, v. 4, n. 4, eaan8917, 2018. DOI: 10.1126/sciadv.aan8917.</p>
+    <p>SCHAUER, E. <em>et al.</em> Proopiomelanocortin-derived peptides are synthesized and released by human keratinocytes. <em>Journal of Clinical Investigation</em>, v. 93, n. 5, p. 2258–2262, 1994.</p>
+    <p><em>Estudos conduzidos pelo fabricante do ativo (Codif Technologie Naturelle): dados não publicados, disponíveis mediante solicitação.</em></p>`,
         ],
       },
     ],
@@ -91,44 +155,47 @@ const sectionsData = [
         id: "bellis1",
         title: "Origem e composição",
         text: [
-          "<p>A <em>Bellis perennis</em> é uma margarida que pertence à família Asteraceae, uma das plantas mais antigas da medicina botânica europeia. O extrato obtido de suas flores é rico em derivados de arbutina, com mecanismo de ação sobre a pigmentação documentado na literatura científica (Chang, 2009; Woźniak et al., 2021).<br><br>O ativo é obtido exclusivamente de flores cultivadas em sistema orgânico certificado, com rastreabilidade completa desde a matéria-prima. Detém as certificações ECOCERT Greenlife, NATRUE e COSMOS.</p>",
+          `<p>A <em>Bellis perennis</em>, da família Asteraceae, é uma planta usada há séculos na medicina tradicional europeia. Suas flores são ricas em compostos fenólicos, como flavonoides e ácidos fenólicos, além de saponinas triterpênicas (Siatka &amp; Kašparová, 2010; Albien &amp; Stark, 2023).</p>
+          <p>As flores vêm de cultivo orgânico, e o ativo tem as certificações ECOCERT Greenlife, NATRUE e COSMOS.</p>`,
         ],
       },
       {
         id: "bellis2",
         title: "Entendendo a origem das manchas na pele",
         text: [
-          "<p>A melanina é um pigmento produzido naturalmente pelos melanócitos, células especializadas que ficam na camada mais profunda da epiderme e cumprem um papel fundamental: proteger o DNA celular da radiação ultravioleta.<br><br>Para isso, cada melanócito age como um pequeno distribuidor: produz o pigmento, empacota em estruturas chamadas melanossomos e as transfere para as células vizinhas, os queratinócitos. Estes absorvem os melanossomos e, à medida que se renovam e migram naturalmente em direção à superfície, carregam consigo esse pigmento, que fica visível na pele.<br><br>Quando fatores como exposição solar acumulada ou variações hormonais desregulam esse processo natural, surgem manchas muitas vezes indesejadas e heterogeneidade de tom (Hearing, 2011).<br><br>No centro desse processo está a tirosinase — a enzima-chave da pigmentação. Sem tirosinase ativa, a melanina não é fabricada (Chang, 2009).<br><br>O que torna este extrato cientificamente relevante não é agir em um único mecanismo, mas interferir em cinco etapas distintas da cadeia de pigmentação de forma simultânea, algo incomum entre ativos clareadores de origem natural.</p>",
+          `<p>A melanina é o pigmento natural da pele. Ela é produzida pelos melanócitos, células que ficam na camada mais profunda da epiderme e têm uma função essencial: proteger o DNA das células contra a radiação ultravioleta.</p>
+          <p>Cada melanócito age como um pequeno distribuidor. Ele produz o pigmento, guarda-o em estruturas chamadas melanossomos e as entrega às células vizinhas, os queratinócitos. À medida que se renovam e sobem em direção à superfície, os queratinócitos levam esse pigmento consigo, e é ele que vemos como a cor da pele.</p>
+          <p>Quando a exposição solar acumulada ou as variações hormonais desregulam esse processo, surgem as manchas e a pigmentação irregular (Hearing, 2011).</p>
+          <p>No centro de tudo está a tirosinase, a enzima-chave da pigmentação. Sem ela, a melanina não é produzida (Chang, 2009).</p>
+          <p>O que torna este extrato cientificamente relevante é atuar em cinco pontos dessa cadeia ao mesmo tempo, algo incomum entre ativos clareadores de origem natural.</p>`,
         ],
       },
       {
         id: "bellis3",
         title: "O que os estudos mostram",
         text: [
-          "<p><em>Os resultados a seguir foram obtidos em estudos conduzidos pelo fabricante do ativo.</em><br><br><b>Redução da tirosinase</b><br>O extrato demonstrou reduzir tanto a expressão quanto a atividade enzimática da tirosinase em melanócitos. Sem tirosinase ativa, a síntese de melanina não avança.<br><br><b>1. Bloqueio de sinal que ativa a produção de manchas</b><br>Quando a pele é exposta à radiação UV, os queratinócitos liberam um mensageiro químico chamado endotelina-1 (ET-1), que instrui os melanócitos a produzirem mais pigmento. Quando cronicamente ativado, esse sinal contribui para manchas duradouras (Imokawa et al., 1992; Tada et al., 1998). O extrato demonstrou reduzir a expressão desse mensageiro nos queratinócitos, interrompendo o sinal antes que chegue aos melanócitos.<br><br><b>2. Bloqueio no hormônio que acelera a hiperpigmentação</b><br>O hormônio α-MSH age como uma chave: ao se encaixar no receptor MC1R do melanócito, ativa a produção aumentada de melanina (García-Borrón et al., 2014). O extrato demonstrou reduzir a capacidade desse hormônio de se encaixar no receptor.<br><br><b>3. Menos alteração de manchas na aparência da pele</b><br>Mesmo produzida, a melanina só afeta a aparência da pele se for transferida do melanócito para os queratinócitos, por um processo de absorção celular onde a estrutura que carrega o pigmento é absorvida e o libera na superfície (Seiberg et al., 2000; Scott et al., 2001). O extrato demonstrou reduzir essa atividade de absorção nos queratinócitos, diminuindo a quantidade de pigmento que chega à superfície.<br><br>O extrato também foi avaliado quanto ao seu potencial de ação sobre manchas decorrentes da exposição solar acumulada, com avaliação instrumental da pigmentação.</p>",
+          `<p><em>Os resultados a seguir foram obtidos em testes ao ingrediente.</em></p>
+          <p><b>1. Bloqueio do sinal que ativa a produção de manchas</b><br>Quando a pele é exposta à radiação UV, os queratinócitos liberam um mensageiro chamado endotelina-1 (ET-1), que instrui os melanócitos a produzir mais pigmento. Quando esse sinal fica ativo de forma contínua, as manchas se tornam duradouras (Imokawa et al., 1992; Tada et al., 1998). O extrato reduziu a produção desse mensageiro nos queratinócitos, interrompendo o sinal antes que ele chegue aos melanócitos.</p>
+          <p><b>2. Bloqueio do hormônio que acelera a pigmentação</b><br>O hormônio α-MSH age como uma chave: ao se encaixar no receptor MC1R do melanócito, aciona uma produção maior de melanina (García-Borrón et al., 2014). O extrato reduziu a capacidade desse hormônio de se encaixar no receptor.</p>
+          <p><b>3. Redução da tirosinase</b><br>Dentro do melanócito, o extrato atua em dois pontos: reduz a produção da tirosinase e reduz a sua atividade. Com menos tirosinase ativa, a síntese de melanina não avança, e o extrato diminuiu a quantidade de melanina produzida pelos melanócitos.</p>
+          <p><b>4. Menos pigmento na superfície da pele</b><br>Mesmo produzida, a melanina só altera a aparência da pele se for transferida do melanócito para os queratinócitos (Seiberg et al., 2000; Scott et al., 2001). O extrato reduziu essa transferência, diminuindo a quantidade de pigmento que chega à superfície.</p>
+          <p>O extrato também foi avaliado quanto ao seu potencial de ação sobre manchas decorrentes da exposição solar acumulada, com avaliação instrumental da pigmentação.</p>`,
         ],
       },
       {
         id: "bellis_referencias",
         title: "Referências",
         text: [
-          `
-
-    <p>CHANG, T. S. An updated review of tyrosinase inhibitors. <em>International Journal of Molecular Sciences</em>, v. 10, n. 6, p. 2440–2475, 2009.<br><br></p>
-
-    <p>GARCÍA-BORRÓN, J. C. <em>et al.</em> MC1R, the cAMP pathway, and the response to solar UV: extending the horizon beyond pigmentation. <em>Pigment Cell &amp; Melanoma Research</em>, v. 27, n. 5, p. 699–720, 2014.<br><br></p>
-
-    <p>HEARING, V. J. Determination of melanin synthetic pathways. <em>Journal of Investigative Dermatology</em>, v. 131, p. E8–E11, 2011.<br><br></p>
-
-    <p>IMOKAWA, G. <em>et al.</em> Endothelins secreted from human keratinocytes are intrinsic mitogens for human melanocytes. <em>Journal of Biological Chemistry</em>, v. 267, n. 34, p. 24675–24680, 1992.<br><br></p>
-
-    <p>SCOTT, G. <em>et al.</em> Keratinocyte-melanocyte interactions during melanosome transfer. <em>Journal of Investigative Dermatology</em>, v. 117, n. 5, p. 1109–1115, 2001.<br><br></p>
-
-    <p>SEIBERG, M. <em>et al.</em> Inhibition of melanosome transfer results in skin lightening. <em>Journal of Investigative Dermatology</em>, v. 115, n. 2, p. 162–167, 2000.<br><br></p>
-
-    <p>TADA, A. <em>et al.</em> Endothelin-1 is a paracrine growth factor that modulates melanogenesis of human melanocytes. <em>Cell Growth &amp; Differentiation</em>, v. 9, n. 7, p. 575–584, 1998.<br><br></p>
-
-    <p><em>Estudos conduzidos pelo fabricante do ativo (Sederma): dados não publicados, disponíveis mediante solicitação.</em><br><br></p>`,
+          `<p>ALBIEN, A.-L.; STARK, T. D. (Bio)active compounds in daisy flower (<em>Bellis perennis</em>). <em>Molecules</em>, v. 28, n. 23, 7716, 2023.</p>
+    <p>CHANG, T. S. An updated review of tyrosinase inhibitors. <em>International Journal of Molecular Sciences</em>, v. 10, n. 6, p. 2440–2475, 2009.</p>
+    <p>GARCÍA-BORRÓN, J. C. <em>et al.</em> MC1R, the cAMP pathway, and the response to solar UV: extending the horizon beyond pigmentation. <em>Pigment Cell &amp; Melanoma Research</em>, v. 27, n. 5, p. 699–720, 2014.</p>
+    <p>HEARING, V. J. Determination of melanin synthetic pathways. <em>Journal of Investigative Dermatology</em>, v. 131, p. E8–E11, 2011.</p>
+    <p>IMOKAWA, G. <em>et al.</em> Endothelins secreted from human keratinocytes are intrinsic mitogens for human melanocytes. <em>Journal of Biological Chemistry</em>, v. 267, n. 34, p. 24675–24680, 1992.</p>
+    <p>SCOTT, G. <em>et al.</em> Keratinocyte-melanocyte interactions during melanosome transfer. <em>Journal of Investigative Dermatology</em>, v. 117, n. 5, p. 1109–1115, 2001.</p>
+    <p>SEIBERG, M. <em>et al.</em> Inhibition of melanosome transfer results in skin lightening. <em>Journal of Investigative Dermatology</em>, v. 115, n. 2, p. 162–167, 2000.</p>
+    <p>SIATKA, T.; KAŠPAROVÁ, M. Seasonal variation in total phenolic and flavonoid contents and DPPH scavenging activity of <em>Bellis perennis</em> L. flowers. <em>Molecules</em>, v. 15, n. 12, p. 9450–9461, 2010.</p>
+    <p>TADA, A. <em>et al.</em> Endothelin-1 is a paracrine growth factor that modulates melanogenesis of human melanocytes. <em>Cell Growth &amp; Differentiation</em>, v. 9, n. 7, p. 575–584, 1998.</p>
+    <p><em>Estudos conduzidos pelo fabricante do ativo (CLR): dados não publicados, disponíveis mediante solicitação.</em></p>`,
         ],
       },
     ],
@@ -142,50 +209,54 @@ const sectionsData = [
     origem: "Província de Jiangxi, China",
     beneficio: "Radiância e microcirculação",
     image: evodia,
-    // texto de origem que antes ficava solto no topo; agora vira a 1ª seção recolhível
-    origemTexto: [
-      "<p>Originária da medicina tradicional oriental, a planta <em>Evodia rutaecarpa</em> (Wu-Zhu-Yu) é cultivada principalmente na província de Jiangxi, na China. Pertence à família Rutaceae. O composto que está presente na linha <b>RHADYANCE</b> é o extrato padronizado obtido da fruta quase madura da planta e desenvolvido para estimular a microcirculação e devolver radiância e vitalidade à pele opaca ou sensibilizada.<br><br>Seu extrato é rico em alcaloides (compostos nitrogenados bioativos derivados de plantas) indólicos bioativos, como evodiamina, rutaecarpina e dehidroevodiamina, além de conter flavonoides (compostos de fenóis) e ácidos graxos (molécula lipídica) (Tian et al., 2019; Chen et al., 2012). </p>",
-    ],
+    alt: "Amanhecer sobre montanhas com neblina, plantações em terraço e uma vila em Jiangxi",
     items: [
       {
         id: "evodea1",
-        title: "Estímulo à microcirculação e melhora da radiância",
+        title: "Origem e composição",
         text: [
-          "<p>Com o avanço da idade e a exposição contínua a fatores ambientais, a microcirculação dérmica sofre redução, comprometendo o aporte de oxigênio e nutrientes às células da pele e, em consequência, sua tonalidade e textura. Estudos <em>in vitro</em> do fabricante do ativo utilizado na linha <b>RHADYANCE</b> demonstraram aumento na produção de óxido nítrico (NO) em <b>111%</b>. O óxido nítrico é um importante mediador da vasodilatação, favorecendo a circulação dérmica e o aporte de nutrientes.</p>",
+          `<p>A <em>Evodia rutaecarpa</em>, conhecida na tradição chinesa como Wu-Zhu-Yu, pertence à família Rutaceae, a mesma dos cítricos. É um arbusto que pode chegar a dez metros de altura e cresce em seu habitat natural na província de Jiangxi, no sul da China. É cultivada por produtores locais em agricultura integrada, sem pesticidas e sem modificação genética.</p>
+          <p>Seus frutos concentram flavonoides com atividade antioxidante, ácidos graxos e dois alcaloides de grande interesse para a pele, a rutaecarpina e a evodiamina. São moléculas que a planta produz como mecanismo de defesa.</p>
+          <p>O extrato usado na linha <b>RHADYANCE</b> é obtido dos frutos por um processo de extração específico e padronizado, com teor garantido de rutaecarpina e evodiamina.</p>`,
         ],
       },
       {
         id: "evodea2",
-        title: "Proteção antipoluição e ação anti-inflamatória",
+        title: "Entendendo a perda de luminosidade da pele",
         text: [
-          "<p>A exposição à poluição do ar, especialmente à fração de partículas finas, está associada à disfunção da barreira cutânea, alteração do microbioma da pele, estresse oxidativo e inflamações persistentes, promovendo envelhecimento precoce, hipersensibilidade e doenças inflamatórias da pele. <br><br>Foi demonstrado que a exposição da pele à poluição do ar altera aspectos de sensibilidade, como dilatação dos poros, vermelhidão, opacidade e aparência não saudável. <br><br>Esses efeitos são atribuídos à presença dos alcaloides evodiamina e rutaecarpina, compostos que possuem atividades antioxidantes e anti-inflamatórias bem documentadas na literatura científica (Forman, 2021; Gu et al., 2020).</p>",
+          `<p>A microcirculação é a rede de pequenos vasos que percorre a pele. Por ela chegam os nutrientes e o oxigênio que sustentam o metabolismo das células e influenciam a cor, a textura e a luminosidade percebida da pele (Braverman e Fonferko, 1982; Li et al., 2006).</p>
+          <p>Com o tempo, essa rede perde densidade e capacidade de resposta. A vasodilatação que depende do óxido nítrico também diminui (Holowatz et al., 2010). A poluição urbana soma a esse desgaste o estresse oxidativo, que deixa a pele opaca (Araviiskaia et al., 2019).</p>`,
         ],
       },
       {
         id: "evodea3",
-        title: "Perfis bioativos e efeitos farmacológicos adicionais",
+        title: "Mais oxigênio e nutrientes para a pele",
         text: [
-          "<p>Evodiamina, principal alcaloide da planta, exibe ação vasodilatadora endotélio-dependente, além de propriedades anti-inflamatórias. Atua por mecanismos como a modulação de vias redox-sensíveis (Tian et al., 2019). Na rutaecarpina, outro alcaloide de destaque, os efeitos são mediados principalmente pela ativação dos receptores TRPV1 (Receptor sensorial envolvido na modulação da inflamação e termorregulação. Pode ser ativado por compostos como rutaecarpina, favorecendo efeitos calmantes e vasculares) e liberação de peptídeo (molécula de aminoácidos curta) relacionado ao gene da calcitonina (regulação dos níveis de cálcio no sangue, CGRP) (Tian et al., 2019).</p>",
+          `<p>O óxido nítrico tem papel central na microcirculação: é ele que sinaliza aos pequenos vasos que devem se dilatar (Holowatz et al., 2010).</p>
+          <p>A rutaecarpina estimula a produção de óxido nítrico nas células que revestem os vasos, por meio da ativação da enzima eNOS (óxido nítrico sintase endotelial) (Lee et al., 2021). Os vasos se dilatam, o fluxo sanguíneo aumenta e mais oxigênio e nutrientes chegam às células. A pele recebe o que precisa para funcionar bem, e isso se reflete em viço e luminosidade.</p>`,
+        ],
+      },
+      {
+        id: "evodea4",
+        title: "O que os estudos mostram",
+        text: [
+          `<p><em>Os resultados a seguir foram obtidos em testes ao ingrediente.</em></p>
+          <p><b>1. Estímulo ao óxido nítrico</b><br>Em células dos vasos da pele humana, o extrato aumentou a liberação de óxido nítrico.</p>
+          <p><b>2. Dilatação dos pequenos vasos</b><br>Em fragmentos de pele humana mantidos em laboratório, a aplicação do extrato em gel provocou a dilatação dos vasos da pele, por meio do óxido nítrico. O teste também mostrou que, na formulação, o ativo chega aos vasos.</p>
+          <p><b>3. Mais fluxo sanguíneo</b><br>Em voluntárias que aplicaram o extrato em metade do rosto por 28 dias, a imagem por Doppler a laser mostrou aumento do fluxo sanguíneo na pele, em comparação com o placebo.</p>
+          <p><b>4. Pele mais radiante</b><br>Em estudo duplo-cego com voluntárias de tez opaca, comparado ao placebo, a avaliação instrumental mostrou melhora da cor, do brilho e da luminosidade da pele após 28 dias. Na avaliação dermatológica, melhoraram todos os critérios ligados a uma pele radiante, incluindo radiância, luminosidade e textura. Na autoavaliação, as voluntárias perceberam a pele menos opaca, mais radiante e com brilho saudável.</p>`,
         ],
       },
       {
         id: "evodea_referencias",
         title: "Referências",
         text: [
-          `
-    <p>CHEN, F. et al. Transdermal behaviors comparisons among <em>Evodia rutaecarpa</em> extracts and major alkaloids by in vitro and in vivo methods. <em>Fitoterapia</em>, v. 83, n. 4, p. 706-713, 2012.</p>
-
-    <p>FORMAN, H. J.; ZHANG, H. Targeting oxidative stress in disease: promise and limitations of antioxidant therapy. <em>Nature Reviews Drug Discovery</em>, v. 20, p. 689-709, 2021.</p>
-
-    <p>ROBERTET. <em>Gatuline® Radiance – Technical Dossier</em>. Grasse: Robertet Group, 2017. Documento interno do fabricante.</p>
-
-    <p>TIAN, K.; LI, J.; XU, S. Rutaecarpine: a promising cardiovascular protective alkaloid from <em>Evodia rutaecarpa</em> (Wu Zhu Yu). <em>Pharmacological Research</em>, v. 141, p. 541–550, 2019.</p>
-
-    <p>WANG, C. et al. Rutaecarpine: a promising cardiovascular protective alkaloid from <em>Evodia rutaecarpa</em>. <em>Phytochemistry Reviews</em>, v. 19, p. 971-985, 2020.</p>
-
-    <p>ZHOU, Y. et al. Air pollution and skin aging: molecular mechanisms and clinical perspectives. <em>Journal of Dermatological Science</em>, v. 104, n. 2, p. 78-85, 2021.</p>
-
-    <p>PEAKVISOR. Jiangxi – China. [Imagem]. Disponível em: <a href="https://peakvisor.com/adm/jiangxi.html" target="_blank" rel="noopener noreferrer" class="underline decoration-[var(--abanic-orange)] underline-offset-2 hover:text-[var(--abanic-orange)]">https://peakvisor.com/adm/jiangxi.html</a>. Acesso em: 08 ago. 2025.</p>`,
+          `<p>ARAVIISKAIA, E. <em>et al.</em> The impact of airborne pollution on skin. <em>Journal of the European Academy of Dermatology and Venereology</em>, v. 33, n. 8, p. 1496–1505, 2019.</p>
+    <p>BRAVERMAN, I. M.; FONFERKO, E. Studies in cutaneous aging: II. The microvasculature. <em>Journal of Investigative Dermatology</em>, v. 78, n. 5, p. 444–448, 1982.</p>
+    <p>HOLOWATZ, L. A.; THOMPSON-TORGERSON, C.; KENNEY, W. L. Aging and the control of human skin blood flow. <em>Frontiers in Bioscience</em>, v. 15, p. 718–739, 2010.</p>
+    <p>LEE, G. H. <em>et al.</em> Rutaecarpine increases nitric oxide synthesis via eNOS phosphorylation by TRPV1-dependent CaMKII and CaMKKβ/AMPK signaling pathway in human endothelial cells. <em>International Journal of Molecular Sciences</em>, v. 22, n. 17, p. 9407, 2021.</p>
+    <p>LI, L. <em>et al.</em> Age-related changes of the cutaneous microcirculation in vivo. <em>Gerontology</em>, v. 52, n. 3, p. 142–153, 2006.</p>
+    <p><em>Estudos conduzidos pelo fabricante do ativo (Gattefossé): dados não publicados, disponíveis mediante solicitação.</em></p>`,
         ],
       },
     ],
@@ -291,7 +362,7 @@ const Explore = () => {
       {/* Índice: atalho para cada ativo (a página passa de 9.000px no celular) */}
       <nav id="indice-ativos" aria-label="Ativos nesta página" className="page-container pb-16 scroll-mt-20">
         <SectionLabel meta={`${sectionsData.length} ativos`}>Nesta página</SectionLabel>
-        <ol className="grid grid-cols-1 sm:grid-cols-3 mt-6" style={{ borderTop: "var(--border-hairline) solid var(--border-default)" }}>
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 mt-6" style={{ borderTop: "var(--border-hairline) solid var(--border-default)" }}>
           {sectionsData.map((ativo, i) => (
             <li key={ativo.id} style={{ borderBottom: "var(--border-hairline) solid var(--border-default)" }}>
               <a href={`#${ativo.id}`} className="group flex items-baseline gap-4 py-5 sm:pr-6 min-h-[44px]">
@@ -332,7 +403,7 @@ const Explore = () => {
               {/* Foto da origem: fica parada no desktop enquanto o texto rola */}
               <figure className="w-full md:w-5/12 md:sticky md:top-28">
                 <div className="w-full overflow-hidden aspect-[4/3] md:aspect-[4/5]">
-                  <img src={ativo.image} alt={`Origem: ${ativo.origem}`} className="w-full h-full object-cover" />
+                  <img src={ativo.image} alt={ativo.alt ?? `Origem: ${ativo.origem}`} className="w-full h-full object-cover" />
                 </div>
                 <figcaption
                   style={{

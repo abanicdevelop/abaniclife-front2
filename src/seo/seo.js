@@ -70,9 +70,9 @@ const PAGINAS = {
     jsonLd: [migalhas([["Início", "/"], ["Produtos", ROTAS.linha]])],
   },
   [ROTAS.ativos]: {
-    title: "A ciência dos ativos: algas vermelhas, margarida e evódia | ABANIC",
+    title: "A ciência dos ativos da linha RHADYANCE | ABANIC",
     description:
-      "Conheça a origem e o que os estudos mostram sobre os ativos naturais da linha RHADYANCE: extrato de algas vermelhas, flor de margarida (Bellis perennis) e evódia.",
+      "Conheça a origem e o que os estudos mostram sobre os ativos naturais da linha RHADYANCE: extrato de algas vermelhas, alga arco-íris, flor de margarida (Bellis perennis) e evódia.",
     image: og("ativos.jpg"),
   },
   [ROTAS.escolhaInteligente]: {
