@@ -255,8 +255,7 @@ const sectionsData = [
     <p>HOLOWATZ, L. A.; THOMPSON-TORGERSON, C.; KENNEY, W. L. Aging and the control of human skin blood flow. <em>Frontiers in Bioscience</em>, v. 15, p. 718–739, 2010.</p>
     <p>LEE, G. H. <em>et al.</em> Rutaecarpine increases nitric oxide synthesis via eNOS phosphorylation by TRPV1-dependent CaMKII and CaMKKβ/AMPK signaling pathway in human endothelial cells. <em>International Journal of Molecular Sciences</em>, v. 22, n. 17, p. 9407, 2021.</p>
     <p>LI, L. <em>et al.</em> Age-related changes of the cutaneous microcirculation in vivo. <em>Gerontology</em>, v. 52, n. 3, p. 142–153, 2006.</p>
-    <p><em>Estudos conduzidos pelo fabricante do ativo (Gattefossé): dados não publicados, disponíveis mediante solicitação.</em></p>
-    <p>PEAKVISOR. Jiangxi – China. [Imagem]. Disponível em: <a href="https://peakvisor.com/adm/jiangxi.html" target="_blank" rel="noopener noreferrer" class="underline decoration-[var(--abanic-orange)] underline-offset-2 hover:text-[var(--abanic-orange)]">https://peakvisor.com/adm/jiangxi.html</a>. Acesso em: 08 ago. 2025.</p>`,
+    <p><em>Estudos conduzidos pelo fabricante do ativo (Gattefossé): dados não publicados, disponíveis mediante solicitação.</em></p>`,
         ],
       },
     ],
