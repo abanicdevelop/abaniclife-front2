@@ -1,40 +1,41 @@
-// Textos "Saiba Mais" dos princípios ativos da linha RHADYANCE (Tier 2, maio/2026).
+// Resumos "Saiba Mais" dos princípios ativos da linha RHADYANCE. Os quatro primeiros seguem o
+// texto completo revisado em dez/2026 (ver Explore.jsx): nada aqui afirma o que lá não está.
 // A chave é o `nome` usado em `ativosCarousel` de productsData.js.
 export const ativosSaibaMais = {
   "Algas Vermelhas": {
     titulo: "Extrato de Algas Vermelhas",
     subtitulo: "Glicanos Sulfatados",
     paragrafos: [
-      "O principal ativo utilizado na formulação da linha <b>RHADYANCE</b> é obtido de algas vermelhas, encontradas no Mar Báltico.",
-      "Os glicanos sulfatados presentes no ativo possuem propriedades antioxidantes e hidratantes.",
-      "Estudos demonstram que o ativo estimula a síntese de ácido hialurônico, tem potencial de estímulo à atividade mitocondrial, oferece suporte à regeneração e reforço da barreira cutânea.",
+      "O ativo central da linha <b>RHADYANCE</b> é obtido de algas vermelhas que crescem nas águas geladas do Mar Báltico, na Baía de Kassari, na Estônia.",
+      "Os glicanos sulfatados presentes no ativo têm propriedades hidratantes e antioxidantes.",
+      "Em testes ao ingrediente, o ativo estimulou a energia celular e a síntese de ácido hialurônico, reforçou a barreira cutânea e aumentou marcadores ligados à integridade da pele.",
     ],
   },
   "Flor de Margarida": {
     titulo: "Extrato de Flor de Margarida",
     cientifico: "Bellis perennis",
     paragrafos: [
-      "A <em>Bellis perennis</em> é uma margarida e uma das plantas mais antigas da medicina botânica europeia. O extrato obtido de suas flores é rico em derivados de arbutina, com mecanismo de ação sobre a pigmentação.",
-      "Estudos demonstram que o ativo reduz a síntese de melanina através da redução de tirosinase, bloqueia o sinal que ativa a produção de manchas na pele exposta à radiação UV (ET-1), bloqueia o hormônio que acelera a hiperpigmentação (α-MSH) e proporciona menos alteração de manchas na aparência da pele.",
+      "A <em>Bellis perennis</em> é uma das plantas mais antigas da botânica europeia. O extrato de suas flores é rico em saponinas, flavonoides e polifenóis, com ação sobre a pigmentação.",
+      "Em testes ao ingrediente, o extrato reduziu o sinal que ativa a produção de manchas (ET-1), a ação do hormônio que acelera a pigmentação (α-MSH), a produção e a atividade da tirosinase e a transferência do pigmento para a superfície da pele.",
     ],
   },
   "Evódia Rutaecarpa": {
     titulo: "Extrato de Evódia",
     cientifico: "Evodia rutaecarpa",
     paragrafos: [
-      "Conhecida na Medicina Tradicional Chinesa há mais de dois mil anos pelo nome de Wu-Zhu-Yu, na província de Jiangxi, no sul da China.",
-      "Suas frutas concentram flavonoides com atividade antioxidante, ácidos graxos e dois alcaloides: a rutaecarpina e a evodiamina.",
-      "A rutaecarpina estimula a chegada de mais oxigênio e nutrientes às células da derme e da epiderme, e isso aparece na superfície como brilho, uniformidade de tom e aspecto descansado.",
-      "Avaliação dermatológica em estudos demonstrou melhora na aparência da pele, incluindo radiância, homogeneidade de tom e textura.",
+      "Conhecida na tradição chinesa como Wu-Zhu-Yu, a <em>Evodia rutaecarpa</em> cresce na província de Jiangxi, no sul da China.",
+      "Seus frutos concentram flavonoides com atividade antioxidante, ácidos graxos e dois alcaloides: a rutaecarpina e a evodiamina.",
+      "A rutaecarpina estimula o óxido nítrico, que dilata os pequenos vasos e leva mais oxigênio e nutrientes às células. Isso aparece na superfície como viço, luminosidade e tom mais uniforme.",
+      "Em estudo duplo-cego, a avaliação dermatológica mostrou melhora da radiância, da homogeneidade de tom e da textura da pele.",
     ],
   },
   "Alga Arco-Íris": {
     titulo: "Extrato de Alga Arco-Íris",
     cientifico: "Cystoseira tamariscifolia",
     paragrafos: [
-      "Encontrada entre a Ilha de Maudez e a Ponta de Penn Lann, na costa atlântica da Bretanha francesa, a alga arco-íris possui propriedade adaptativa à variação constante de luminosidade provocada pelas marés.",
-      "O extrato de alga arco-íris atua em seis pontos distintos da cascata de produção de melanina de forma simultânea, incluindo um mecanismo que vai além da prevenção: a degradação do pigmento já existente na superfície da pele.",
-      "Estudos demonstram que o ativo interrompe o sinal que ativa a produção de manchas (POMC), bloqueia a produção e a maturação da melanina (PMEL17), controla o pigmento que chega à superfície e protege contra a luz azul.",
+      "Encontrada entre a Ilha de Maudez e a Ponta de Penn Lann, na costa atlântica da Bretanha francesa, a alga arco-íris muda de cor quando submersa, uma adaptação à luz que varia com as marés.",
+      "O extrato atua em seis pontos da cascata de produção de melanina ao mesmo tempo: do sinal que inicia a pigmentação até a degradação do pigmento que já chegou à superfície da pele.",
+      "Em testes ao ingrediente, reduziu a expressão do POMC e da PMEL17, desacelerou a transferência do pigmento para a superfície e, em células expostas à luz azul, preservou a viabilidade celular.",
     ],
   },
   "Calêndula": {
